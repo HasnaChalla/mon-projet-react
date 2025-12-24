@@ -1,0 +1,33 @@
+* {
+
+    box-sizing: border-box;
+    font-family: 'Segoe UI', 'Roboto', 'Helvetica';
+
+}
+
+body {
+    margin: none;
+    color: #e5d9f1;
+    background-image: linear-gradient(to bottom, #180d27, #0c0219);
+    min-height: 100vh;
+}
+
+#App {
+    margin: 2rem auto;
+    max-width: 40rem;
+    background-image: linear-gradient(to bottom, #341a89, #3a1967);
+    border-radius: 6px;
+    box-shadow: 2px 2px;
+    padding: 1rem;
+    text-align: center;
+}
+
+h1 {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+span {
+    background-color: #3a1967;
+}
